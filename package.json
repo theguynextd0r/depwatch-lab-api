@@ -19,7 +19,7 @@
   "homepage": "https://github.com/theguynextd0r/depwatch-lab-api#readme",
   "dependencies": {
     "lodash": "4.17.15",
-    "minimist": "1.2.5",
+    "minimist": "1.2.6",
     "request": "2.88.2"
   }
 }
